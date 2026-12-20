@@ -4,7 +4,7 @@ Since the source data downloaded from the publisher’s website are somewhat dis
 
 ## Download the data and model weights
 
-Download [metrics-data-v1.zip](https://github.com/mywang1994/cligen_gen/releases/download/metrics-v1/metrics-data-v1.zip) from the **metrics-v1** release. Save it in this `metrics/` directory.
+Download [metrics-data-v1.zip](https://github.com/mywang1994/cligen_gen/releases/download/metrics_data/metrics-data-v1.zip) from the **metrics-v1** release. Save it in this `metrics/` directory.
 
 From the repository root, run the following commands to extract the files.
 
