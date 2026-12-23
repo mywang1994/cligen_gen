@@ -147,7 +147,7 @@ The script creates `figures/` if needed and saves each plot as a 240 dpi PNG.
 | [figure05.png](metrics/step_ck/figure5.png) | run `metrics/step_ck/plot_step.py` |
 | [figure06.png](metrics/figures/figure06.png) | Docking scores, ligand efficiency, and maximum similarity across three targets. |
 | [figure07.png](metrics/figures/figure07.png) | Root-mean-square deviation (RMSD) between generated poses and ideal poses for ClickGen and ClickGen-inpainting. |
-| t-SNE plots [figure04.png](metrics/tsne_ck/figure4.png) [figure06a.png](metrics/tsne_ck/figure6.png) |  t-SNE is stochastic, the plots show comparable chemical space coverage and support the same conclusions as reported in the paper. |
+| t-SNE plots [figure04.png](metrics/tsne_ck/figure4.png) [figure06a.png](metrics/tsne_ck/figure6.png) | run `metrics/tsne_ck/plot_stne.py` t-SNE is stochastic, the plots show comparable chemical space coverage and support the same conclusions as reported in the paper. |
 
 
 
